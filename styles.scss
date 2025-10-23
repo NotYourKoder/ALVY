@@ -1,0 +1,697 @@
+@font-face {
+    font-family: h1;
+    src: url(63cffc0a3942456e003bc265_Chillax-Regular.woff);
+}
+
+@font-face {
+    font-family: p;
+    src: url(63cffc20aa8997095067596f_Satoshi-Light.woff);
+}
+
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #121212;
+    font-size: clamp(14px, 1vw, 18px);
+}
+
+h1 {
+    font-family: h1;
+    color: white;
+}
+
+p {
+    font-family: p;
+    color: white;
+}
+
+.logo {
+    padding: 1.5rem;
+    margin-top: 1rem;
+}
+
+@mixin flex-column($gap: 0rem) {
+    display: flex;
+    flex-direction: column;
+    gap: $gap;
+}
+
+section {
+    max-width: 2000px;
+}
+
+main {
+    width: 100%;
+    align-items: center;
+    @include flex-column(0rem);
+
+    section.view1 {
+        width: 100%;
+        @include flex-column(1rem);
+        padding: 1rem;
+
+        .top {
+            width: 100%;
+
+            img {
+                width: 100%;
+                border-radius: 10px;
+            }
+        }
+
+        .bottom {
+            background-color: #1E1E1E;
+            border-radius: 10px;
+            padding: 2rem;
+            @include flex-column(3.5rem);
+
+            .text {
+                @include flex-column(0.7rem);
+
+                h1 {
+                    font-weight: 200;
+                    font-size: 2.35rem;
+                    line-height: 2.7rem;
+                }
+
+                p {
+                    font-weight: 100;
+                    font-size: 1.3rem;
+                    line-height: 2rem;
+                    opacity: 0.5;
+                }
+
+                button {
+                    background: transparent;
+                    border: none;
+                    cursor: pointer;
+                    color: white;
+                    font-weight: 100;
+                    font-size: 0.8rem;
+                    display: flex;
+                    align-items: center;
+                    gap: 0.8rem;
+                    word-spacing: 0.3rem;
+
+                    .arrow-circle {
+                        border: 2px solid #474747;
+                        border-radius: 50%;
+                        width: 30px;
+                        height: 30px;
+                        background-color: #292929;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        font-size: 1.2rem;
+                        color: rgba(255, 255, 255, 0.507);
+                    }
+                }
+            }
+        }
+    }
+
+    section.view2 {
+        @include flex-column(1rem);
+        width: 100%;
+        padding: 1rem;
+        color: white;
+
+        .top,
+        .bottom {
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+
+            .element {
+                text-align: center;
+                font-family: h1;
+                @include flex-column(0.5rem);
+
+                small {
+                    opacity: 0.6;
+                    text-transform: uppercase;
+                    font-size: 1rem;
+                    letter-spacing: 1.5px;
+                    line-height: 2rem;
+                }
+
+                h2 {
+                    font-size: 2.5rem;
+                    font-weight: 200;
+                }
+            }
+        }
+
+    }
+
+    section.view3 {
+        width: 100%;
+        @include flex-column(1rem);
+        padding: 1.5rem;
+
+        .top {
+            width: 100%;
+
+            img {
+                width: 100%;
+                border-radius: 10px;
+            }
+        }
+
+        .bottom {
+            background-color: #1E1E1E;
+            border-radius: 10px;
+            padding: 2rem;
+            @include flex-column(4.5rem);
+
+            .text {
+                @include flex-column(0.7rem);
+
+                h1 {
+                    font-weight: 200;
+                    font-size: 2.35rem;
+                    line-height: 2.7rem;
+                }
+
+                p {
+                    font-weight: 100;
+                    font-size: 1.2rem;
+                    line-height: 2rem;
+                    opacity: 0.5;
+                }
+            }
+        }
+    }
+
+    section.view4 {
+        width: 100%;
+        @include flex-column(1rem);
+        padding: 1.5rem;
+
+        .top {
+            width: 100%;
+
+            img {
+                width: 100%;
+                border-radius: 10px;
+            }
+        }
+
+        .bottom {
+            background-color: #1E1E1E;
+            border-radius: 10px;
+            padding: 2rem;
+            @include flex-column(4.5rem);
+
+            .text {
+                @include flex-column(0.7rem);
+
+                h1 {
+                    font-weight: 200;
+                    font-size: 2.35rem;
+                    line-height: 2.7rem;
+                }
+
+                p {
+                    font-weight: 100;
+                    font-size: 1.2rem;
+                    line-height: 2rem;
+                    opacity: 0.5;
+                }
+            }
+        }
+    }
+
+    section.view5 {
+        width: 100%;
+        padding: 1.5rem;
+        @include flex-column(1.5rem);
+        color: white;
+
+        .team-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            h2 {
+                font-family: h1;
+                font-weight: 200;
+                font-size: 1.5rem;
+                text-transform: uppercase;
+            }
+
+            .find-job-btn {
+                color: white;
+                font-family: h1;
+                font-weight: 100;
+                font-size: 1rem;
+                display: flex;
+                align-items: center;
+                gap: 0.8rem;
+                text-decoration: none;
+                text-transform: uppercase;
+                word-spacing: 0.3rem;
+
+                .arrow-circle {
+                    border: 2px solid #474747;
+                    border-radius: 50%;
+                    width: 30px;
+                    height: 30px;
+                    background-color: #1E1E1E;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    font-size: 1.2rem;
+                    color: rgba(255, 255, 255, 0.582);
+                }
+            }
+        }
+
+        .team-grid {
+            width: 100%;
+            @include flex-column(1rem);
+        }
+
+        .team-card {
+            width: 100%;
+            aspect-ratio: 1/1;
+            border-radius: 10px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            overflow: hidden;
+
+            .card-socials {
+                display: flex;
+                gap: 0.5rem;
+                align-self: flex-end;
+
+                a {
+                    color: rgba(255, 255, 255, 0.658);
+                    text-decoration: none;
+                    font-family: p;
+                    font-size: 0.9rem;
+                    width: 30px;
+                    height: 30px;
+                    border-radius: 50%;
+                    border: 1px solid rgba(255, 255, 255, 0.151);
+                    background-color: rgba(255, 255, 255, 0.1);
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                }
+            }
+
+            .card-info {
+                width: 100%;
+                padding: 1.5rem 1rem;
+                background-color: rgba(255, 255, 255, 0.1);
+                backdrop-filter: blur(10px);
+                border-radius: 8px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+
+                h3 {
+                    font-family: h1;
+                    font-weight: 200;
+                    font-size: 1.4rem;
+                    text-transform: uppercase;
+                    color: white;
+                }
+
+                p {
+                    font-family: "Roboto", sans-serif;
+                    font-size: 1rem;
+                    text-transform: uppercase;
+                    color: white;
+                }
+            }
+        }
+    }
+
+    section.view6 {
+        width: 100%;
+        @include flex-column(1rem);
+        padding: 1.5rem;
+
+        .join-image {
+            width: 100%;
+
+            img {
+                width: 100%;
+                border-radius: 10px;
+            }
+        }
+
+        .join-text {
+            background-color: #1E1E1E;
+            border-radius: 10px;
+            padding: 2rem;
+            @include flex-column();
+            justify-content: space-between;
+            gap: 1rem;
+
+            p {
+                opacity: 0.7;
+                text-transform: uppercase;
+                font-size: 1rem;
+                font-family: h1;
+            }
+
+            .text {
+                @include flex-column(0.7rem);
+
+                h1 {
+                    font-weight: 200;
+                    font-size: 2.35rem;
+                    line-height: 2.7rem;
+                }
+
+                margin-bottom: 4rem;
+            }
+
+            .find-job-btn {
+                color: white;
+                font-family: h1;
+                font-weight: 100;
+                font-size: 1rem;
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+                text-decoration: none;
+                text-transform: uppercase;
+
+                .arrow-circle {
+                    border: 2px solid #474747;
+                    border-radius: 50%;
+                    width: 30px;
+                    height: 30px;
+                    background-color: #292929;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    font-size: 1.2rem;
+                    color: rgba(255, 255, 255, 0.507);
+                }
+            }
+        }
+    }
+
+    section.view7 {
+        width: 100%;
+        padding: 1.5rem;
+
+        .contact-box {
+            background-color: #CEBD63;
+            border-radius: 10px;
+            padding: 2rem;
+            @include flex-column();
+            gap: 2rem;
+
+            p {
+                color: #121212;
+                font-size: 1rem;
+                font-family: h1;
+                text-transform: uppercase;
+                margin-bottom: 1rem;
+            }
+            .text {
+                h1 {
+                    font-weight: 200;
+                    font-size: 3rem;
+                    line-height: 2.7rem;
+                    color: #121212;
+                    text-transform: uppercase;
+                }
+            }
+            .get-in-touch-btn {
+                background-color: #121212;
+                color: white;
+                font-family: h1;
+                font-weight: 100;
+                font-size: 1.2rem;
+                text-decoration: none;
+                text-transform: uppercase;
+                padding: 1rem 1.5rem;
+                border-radius: 10px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 0.5rem;
+
+                i {
+                    font-size: 1.2rem;
+                }
+            }
+        }
+    }
+}
+
+
+@media (min-width: 900px) {
+
+    main {
+
+        padding: 0rem 0.5rem;
+
+        section.view1 {
+            flex-direction: row;
+            gap: 1rem;
+
+            .top,
+            .bottom {
+                width: 50%;
+            }
+
+            .bottom {
+                justify-content: space-between;
+                padding: 4rem;
+
+                .text {
+                    gap: 1rem;
+
+                    h1 {
+                        font-size: 3.5rem;
+                        line-height: 4rem;
+                        text-transform: uppercase;
+                    }
+
+                    p {
+                        width: 75%;
+                        font-size: 1.3rem;
+                        line-height: 1.5rem;
+                    }
+
+                    button {
+                        padding: 1rem 0rem;
+                        font-size: 0.8rem;
+
+                        .arrow-circle {
+                            width: 40px;
+                            height: 40px;
+                            font-size: 1.5rem;
+                        }
+                    }
+                }
+            }
+        }
+
+        section.view2 {
+            flex-direction: row;
+            padding: 2.5rem 6rem;
+            gap: 1rem;
+
+            .top,
+            .bottom {
+                .element {
+                    line-height: 2.5rem;
+
+                    small {
+                        font-size: 0.8rem;
+                    }
+
+                    h2 {
+                        font-size: 3.5rem;
+                    }
+                }
+            }
+        }
+
+        section.view3 {
+            flex-direction: row-reverse;
+            gap: 1rem;
+
+            .top,
+            .bottom {
+                width: 50%;
+            }
+
+            .bottom {
+                justify-content: space-between;
+                padding: 4rem;
+
+                .text {
+                    gap: 1rem;
+
+                    h1 {
+                        font-size: 2.8rem;
+                        line-height: 3.5rem;
+                        text-transform: uppercase;
+                    }
+
+                    p {
+                        font-size: 1.1rem;
+                        line-height: 1.5rem;
+                        column-count: 2;
+                        column-gap: 2rem;
+                    }
+                }
+            }
+        }
+
+        section.view4 {
+            flex-direction: row;
+            gap: 1rem;
+
+            .top,
+            .bottom {
+                width: 50%;
+            }
+
+            .bottom {
+                justify-content: space-between;
+                padding: 4rem;
+
+                .text {
+                    gap: 1rem;
+
+                    h1 {
+                        width: 90%;
+                        font-size: 2.8rem;
+                        line-height: 3.5rem;
+                        text-transform: uppercase;
+                    }
+
+                    p {
+                        font-size: 1rem;
+                        line-height: 1.5rem;
+                        column-count: 2;
+                        column-gap: 2rem;
+                    }
+                }
+            }
+        }
+
+        section.view5 {
+            gap: 1rem;
+
+            .team-header {
+                h2 {
+                    font-size: 2.5rem;
+                }
+            }
+
+            .team-grid {
+                flex-direction: row;
+                gap: 1rem;
+            }
+
+            .team-card {
+                width: 33.33%;
+                padding: 1rem;
+
+                .card-socials {
+                    a {
+                        width: 35px;
+                        height: 35px;
+                    }
+                }
+
+                .card-info {
+                    padding: 1.5rem 1.5rem;
+
+                    h3 {
+                        font-size: 1.1rem;
+
+                    }
+
+                    p {
+                        font-size: 0.9rem;
+                    }
+                }
+            }
+        }
+
+        section.view6 {
+            flex-direction: row;
+            gap: 1rem;
+
+            .join-image,
+            .join-text {
+                width: 50%;
+            }
+
+            .join-text {
+                justify-content: space-between;
+                padding: 4rem;
+
+                .text {
+                    h1 {
+                        width: 90%;
+                        font-size: 2.8rem;
+                        line-height: 3.5rem;
+                        text-transform: uppercase;
+                    }
+                }
+
+                .find-job-btn {
+                    padding: 1rem 0rem;
+                    font-size: 0.8rem;
+
+                    .arrow-circle {
+                        width: 40px;
+                        height: 40px;
+                        font-size: 1.5rem;
+                    }
+                }
+            }
+        }
+
+        section.view7 {
+            .contact-box {
+                flex-direction: row; 
+                align-items: center;
+                justify-content: space-between;
+                padding: 4rem; 
+                gap: 2rem;
+
+                .contact-text {
+                    flex-basis: 60%; 
+                }
+                .text {
+                    h1 {
+                        font-size: 4rem; 
+                        line-height: 4rem;
+                    }
+                }
+                .get-in-touch-btn {
+                    margin-top: 6rem;
+                    padding: 1rem 2rem; 
+                    font-size: 0.9rem;
+                }
+            }
+        }
+    }
+}
